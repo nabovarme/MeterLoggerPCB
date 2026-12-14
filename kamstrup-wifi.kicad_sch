@@ -3541,6 +3541,12 @@
 		(color 0 0 0 0)
 		(uuid "f0e28a75-e8e2-4c91-8e14-f88171e152ae")
 	)
+	(junction
+		(at 228.6 129.54)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f78a3b4d-88f6-408a-b22a-b4bdf95fe1b5")
+	)
 	(wire
 		(pts
 			(xy 87.63 139.7) (xy 95.25 139.7)
@@ -3660,6 +3666,16 @@
 			(type default)
 		)
 		(uuid "13a6c0a5-4a2c-4942-a68e-44de8588bb83")
+	)
+	(wire
+		(pts
+			(xy 215.9 129.54) (xy 228.6 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14be14c2-32ab-4220-be04-448af31e81df")
 	)
 	(wire
 		(pts
@@ -3843,6 +3859,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 138.43) (xy 215.9 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d9bcc47-b1e2-4291-b479-ec4e7d2cad4c")
+	)
+	(wire
+		(pts
 			(xy 26.67 105.41) (xy 26.67 129.54)
 		)
 		(stroke
@@ -3880,6 +3906,16 @@
 			(type solid)
 		)
 		(uuid "4ee9c668-e4fd-4035-a620-1242c5e1fc52")
+	)
+	(wire
+		(pts
+			(xy 228.6 129.54) (xy 228.6 130.81)
+		)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(uuid "50d3620e-0f60-44f8-afab-2dfdd4a4f3ce")
 	)
 	(wire
 		(pts
@@ -4103,16 +4139,6 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 130.81) (xy 213.36 140.97)
-		)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(uuid "72bf1c3b-6c72-44bd-9e99-49266a226b35")
-	)
-	(wire
-		(pts
 			(xy 160.02 130.81) (xy 160.02 189.23)
 		)
 		(stroke
@@ -4120,6 +4146,16 @@
 			(type solid)
 		)
 		(uuid "77680a68-6cd2-42ed-8488-f697073cfbf4")
+	)
+	(wire
+		(pts
+			(xy 215.9 133.35) (xy 215.9 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7786101b-1281-4a1b-87df-40505ed21459")
 	)
 	(wire
 		(pts
@@ -4233,7 +4269,7 @@
 	)
 	(wire
 		(pts
-			(xy 195.58 130.81) (xy 213.36 130.81)
+			(xy 195.58 130.81) (xy 199.39 130.81)
 		)
 		(stroke
 			(width 0.1524)
@@ -4483,7 +4519,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 123.19) (xy 228.6 130.81)
+			(xy 228.6 123.19) (xy 228.6 129.54)
 		)
 		(stroke
 			(width 0.1524)
@@ -4886,84 +4922,6 @@
 			(project "kamstrup-wifi"
 				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
 					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "kamstrup-wifi-eagle-import:GND")
-		(at 213.36 143.51 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "247e76e1-2d57-49ec-b089-33ad9ad77a57")
-		(property "Reference" "#GND11"
-			(at 213.36 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 210.82 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.778 1.5113)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Footprint" ""
-			(at 213.36 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 213.36 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 213.36 143.51 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d1c7a117-f532-40bc-9cda-510223d069cb")
-		)
-		(instances
-			(project "kamstrup-wifi"
-				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
-					(reference "#GND11")
 					(unit 1)
 				)
 			)
@@ -6682,6 +6640,84 @@
 	)
 	(symbol
 		(lib_id "kamstrup-wifi-eagle-import:3.3V")
+		(at 199.39 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7e2adb5b-6f97-4ec4-9504-f94a367562e1")
+		(property "Reference" "#SUPPLY09"
+			(at 199.39 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "3.3V"
+			(at 198.374 127.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 199.39 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 199.39 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "124a874e-454c-433a-a3c1-8ede32350606")
+		)
+		(instances
+			(project "kamstrup-wifi"
+				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
+					(reference "#SUPPLY09")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kamstrup-wifi-eagle-import:3.3V")
 		(at 48.26 33.02 0)
 		(unit 1)
 		(body_style 1)
@@ -7260,6 +7296,87 @@
 		)
 	)
 	(symbol
+		(lib_id "kamstrup-wifi-eagle-import:C-EU_C0805")
+		(at 215.9 135.89 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a8d70b9f-ac83-42c5-ba24-b71c448e08ee")
+		(property "Reference" "C2"
+			(at 214.12 136.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "100nF"
+			(at 214.12 134.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" "kamstrup-wifi-import-fps:R0805"
+			(at 215.9 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3820bdf1-26dd-4976-ac35-9fbe9a5be06a")
+		)
+		(pin "2"
+			(uuid "fb0c5c36-9834-4b30-bf9b-f68f66112b26")
+		)
+		(instances
+			(project "kamstrup-wifi"
+				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "kamstrup-wifi-eagle-import:GND")
 		(at 236.22 81.28 0)
 		(unit 1)
@@ -7413,6 +7530,84 @@
 			(project "kamstrup-wifi"
 				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
 					(reference "JP3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "kamstrup-wifi-eagle-import:GND")
+		(at 215.9 143.51 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6ff5971-8d9c-4318-abb8-7476703ea075")
+		(property "Reference" "#GND013"
+			(at 215.9 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 213.36 146.05 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.778 1.5113)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 215.9 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3d655b24-a28c-4c42-a3ad-1641fc00c047")
+		)
+		(instances
+			(project "kamstrup-wifi"
+				(path "/b8d6bd9c-8b75-4ac6-aab5-287da5fc0a08"
+					(reference "#GND013")
 					(unit 1)
 				)
 			)
